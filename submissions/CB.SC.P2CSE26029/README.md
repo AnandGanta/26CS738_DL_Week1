@@ -1,8 +1,8 @@
 # Lab 01 – Teaching a Machine to Learn
 
 **Course:** 26CS738 – Deep Learning  
-**Student:** [Enter your name]  
-**Roll number:** [Enter your university roll number]
+**Student:** Tanala Phanendra 
+**Roll number:** CB.SC.P2CSE26029
 
 ## Implementation
 
