@@ -60,9 +60,7 @@ The notebook includes responses to all seven reflection questions:
 
 ## 6. AI Assistance Disclosure
 
-AI assistance was used as a supporting resource during the laboratory work, including help with understanding the task, code guidance and debugging, interpreting machine-learning concepts, and improving the clarity of explanations and diagrams.
-
-The student remains responsible for the submitted implementation and its interpretation. AI-generated suggestions and outputs should be checked rather than accepted without verification.
+I was using assistance of AI for understanding the task and debugging, interpreting machine-learning concepts, and improving the clarity of explanations and diagrams.
 
 **Verification to complete before submission:**
 - Run the notebook from the first cell to the last cell and confirm that all cells execute without errors.
