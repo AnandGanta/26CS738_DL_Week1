@@ -30,5 +30,6 @@ An AI coding assistant helped structure the notebook and draft code explanations
 - [✓] Confirmed the evaluation model was fitted only on the training subset.
 - [✓] Can explain the code, outputs, and limitations.
 
-Declaration
+Declaration:
+
 I confirm that I understand the submitted implementation and can explain the code, experiments, and results during evaluation.
