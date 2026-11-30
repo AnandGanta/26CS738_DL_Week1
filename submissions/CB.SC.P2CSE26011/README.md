@@ -62,12 +62,6 @@ The notebook includes responses to all seven reflection questions:
 
 I was using assistance of AI for understanding the task and debugging, interpreting machine-learning concepts, and improving the clarity of explanations and diagrams.
 
-**Verification to complete before submission:**
-- Run the notebook from the first cell to the last cell and confirm that all cells execute without errors.
-- Check that the displayed dataset, feature/target selection, predictions, decision-tree visualisation, and evaluation outputs correspond to the code.
-- Review the experiment results and reflection answers to ensure that the written interpretations agree with the actual notebook outputs.
-
-## 7. Files
 
 The student submission folder should contain:
 
