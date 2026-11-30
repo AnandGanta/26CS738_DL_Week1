@@ -21,7 +21,7 @@ The decision tree learns feature-based threshold rules from the supplied example
 The dataset contains only ten illustrative observations. The test subset is very small, so accuracy can change substantially with a different split. Results must not be interpreted as reliable real-world predictions about student performance.
 
 ## AI assistance disclosure
-An AI coding assistant helped structure the notebook and draft code explanations and interpretations. I am responsible for reviewing, running, validating, and understanding the submitted work.
+An AI coding assistant helped structure the notebook and code explanations and interpretations. I am responsible for reviewing, running, validating, and understanding the submitted work.
 
 **Verification to complete and confirm before submission:**
 - [✓] Executed all notebook cells from beginning to end without errors.
