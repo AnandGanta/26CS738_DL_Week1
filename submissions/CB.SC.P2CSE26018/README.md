@@ -26,5 +26,5 @@ An AI coding assistant helped organise the notebook, draft and explain code, and
 
 ## Files
 
-* `Lab\\\_01.ipynb` – completed notebook with code, outputs, visualisations, challenges, and reflection answers.
+* `Lab_01.ipynb` – completed notebook with code, outputs, visualisations, challenges, and reflection answers.
 
